@@ -1,0 +1,11 @@
+from table_task import university
+university.clear_data()
+university.table_students_creating()
+university.table_courses_creating()
+university.table_student_courses_creating()
+university.table_students_adding()
+university.table_courses_adding()
+university.table_student_courses_adding()
+university.task1()
+university.task2()
+university.task3()
